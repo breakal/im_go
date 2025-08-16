@@ -20,7 +20,7 @@ func Connect() {
     // 从环境变量中读取 DSN
     dsn := os.Getenv("DSN")
     if dsn==""{
-        dsn := "your_app_user:StrongPassword!234@tcp(127.0.0.1:3306)/im_db?charset=utf8mb4&parseTime=True&loc=Local"
+        dsn = "your_app_user:StrongPassword!234@tcp(127.0.0.1:3306)/im_db?charset=utf8mb4&parseTime=True&loc=Local"
     }
     
     db, err := gorm.Open(mysql.Open(dsn), &gorm.Config{})

@@ -1,5 +1,5 @@
 # 使用官方 Go 镜像作为构建阶段的基础镜像
-FROM golang:1.22 AS builder
+FROM golang:latest AS builder
 
 # 设置工作目录
 WORKDIR /app
