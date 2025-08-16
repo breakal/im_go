@@ -9,6 +9,8 @@ COPY go.mod ./
 COPY go.sum ./
 
 # 下载所有依赖，这里使用了 Go 模块缓存，加速构建
+# 使用中国大陆的 Go 代理
+ENV GOPROXY=https://goproxy.cn
 RUN go mod download
 
 # 将整个项目源文件复制到工作目录
